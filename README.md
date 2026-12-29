@@ -9,9 +9,6 @@ I build backend services, security tooling and AI agents, plus the occasional ga
 
 Open-source authentication and access-control proxy for self-hosted Elasticsearch and Kibana. It covers LDAP/Active Directory, SSO and audit logs, denies by default, and comes with a read-only AI assistant for Kibana.
 
-### [openapi-codemode](https://github.com/dre7djib/openapi-codemode) · Python
-
-Turns any OpenAPI spec into an MCP server with just two tools: `search` finds the right routes, `execute` runs a program in a Docker sandbox. No more one tool per endpoint.
 
 ### [VulnPilot](https://github.com/dre7djib/vulnpilot) · Python
 
